@@ -69,3 +69,4 @@ No, Note Echo echoes the MIDI you play in. It shapes repeats but does not create
 Audiothing Note Echo is a product of AudioThing. Windows and VST are trademarks of their respective owners. This page is an unofficial quick-start reference for the plugin.
 
 <!-- m:d5536388fd -->
+
